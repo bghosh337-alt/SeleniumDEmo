@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Report configuration]]>
+    </line>
+    <line>
+      <![CDATA[establish of database connectivity]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel test]]>
+    </line>
+    <line>
+      <![CDATA[Hello Amazon]]>
+    </line>
+    <line>
+      <![CDATA[Hello Blinkit]]>
+    </line>
+    <line>
+      <![CDATA[Hello Flipkart]]>
+    </line>
+    <line>
+      <![CDATA[Hello Instamart]]>
+    </line>
+    <line>
+      <![CDATA[Hello Zepto]]>
+    </line>
+    <line>
+      <![CDATA[used for parallel test]]>
+    </line>
+    <line>
+      <![CDATA[closing of database connectivity]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-11-20T11:42:33 IST" name="Suite" finished-at="2025-11-20T11:42:49 IST" duration-ms="15307">
+    <groups>
+      <group name="regression">
+        <method signature="Sample1.amazon()[pri:0, instance:campaign.Sample1@54dcfa5a]" name="amazon" class="campaign.Sample1"/>
+        <method signature="Sample1.blinkit()[pri:0, instance:campaign.Sample1@54dcfa5a]" name="blinkit" class="campaign.Sample1"/>
+        <method signature="Sample1.flipkart()[pri:0, instance:campaign.Sample1@54dcfa5a]" name="flipkart" class="campaign.Sample1"/>
+        <method signature="Sample1.instamart()[pri:0, instance:campaign.Sample1@54dcfa5a]" name="instamart" class="campaign.Sample1"/>
+        <method signature="Sample1.zepto()[pri:0, instance:campaign.Sample1@54dcfa5a]" name="zepto" class="campaign.Sample1"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="CreateCampaignTest.CreateCampaignWithExpectedDateTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" name="CreateCampaignWithExpectedDateTest" class="campaign.CreateCampaignTest"/>
+        <method signature="CreateCampaignTest.CreateCampaignWithMandatoryDetailsTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" name="CreateCampaignWithMandatoryDetailsTest" class="campaign.CreateCampaignTest"/>
+        <method signature="CreateCampaignTest.CreateCampaignWithStatusTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" name="CreateCampaignWithStatusTest" class="campaign.CreateCampaignTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-11-20T11:42:33 IST" name="Test" finished-at="2025-11-20T11:42:49 IST" duration-ms="15307">
+      <class name="campaign.Sample1">
+        <test-method signature="amazon()[pri:0, instance:campaign.Sample1@54dcfa5a]" started-at="2025-11-20T11:42:49 IST" name="amazon" finished-at="2025-11-20T11:42:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hello Amazon]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- amazon -->
+        <test-method signature="blinkit()[pri:0, instance:campaign.Sample1@54dcfa5a]" started-at="2025-11-20T11:42:49 IST" name="blinkit" finished-at="2025-11-20T11:42:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hello Blinkit]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- blinkit -->
+        <test-method signature="flipkart()[pri:0, instance:campaign.Sample1@54dcfa5a]" started-at="2025-11-20T11:42:49 IST" name="flipkart" finished-at="2025-11-20T11:42:49 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hello Flipkart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- flipkart -->
+        <test-method signature="instamart()[pri:0, instance:campaign.Sample1@54dcfa5a]" started-at="2025-11-20T11:42:49 IST" name="instamart" finished-at="2025-11-20T11:42:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hello Instamart]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- instamart -->
+        <test-method signature="zepto()[pri:0, instance:campaign.Sample1@54dcfa5a]" started-at="2025-11-20T11:42:49 IST" name="zepto" finished-at="2025-11-20T11:42:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Hello Zepto]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- zepto -->
+      </class> <!-- campaign.Sample1 -->
+      <class name="campaign.CreateCampaignTest">
+        <test-method is-config="true" signature="beforesuite()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:33 IST" name="beforesuite" finished-at="2025-11-20T11:42:33 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[establish of database connectivity]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforesuite -->
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:33 IST" name="beforetest" finished-at="2025-11-20T11:42:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel test]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:33 IST" name="beforeclass" finished-at="2025-11-20T11:42:35 IST" duration-ms="1531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:35 IST" name="beforemethod" finished-at="2025-11-20T11:42:36 IST" duration-ms="1176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="CreateCampaignWithExpectedDateTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:36 IST" name="CreateCampaignWithExpectedDateTest" finished-at="2025-11-20T11:42:38 IST" duration-ms="1817" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Campaign CAMPAIGNv Successfully Added] but found [Campaign is Not Added]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Campaign CAMPAIGNv Successfully Added] but found [Campaign is Not Added]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at campaign.CreateCampaignTest.CreateCampaignWithExpectedDateTest(CreateCampaignTest.java:114)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateCampaignWithExpectedDateTest -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:38 IST" name="aftermethod" finished-at="2025-11-20T11:42:39 IST" duration-ms="1097" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:39 IST" name="beforemethod" finished-at="2025-11-20T11:42:40 IST" duration-ms="998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="CreateCampaignWithMandatoryDetailsTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:40 IST" name="CreateCampaignWithMandatoryDetailsTest" finished-at="2025-11-20T11:42:41 IST" duration-ms="1210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateCampaignWithMandatoryDetailsTest -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:41 IST" name="aftermethod" finished-at="2025-11-20T11:42:42 IST" duration-ms="859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:42 IST" name="beforemethod" finished-at="2025-11-20T11:42:44 IST" duration-ms="1485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="CreateCampaignWithStatusTest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:44 IST" name="CreateCampaignWithStatusTest" finished-at="2025-11-20T11:42:47 IST" duration-ms="3195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateCampaignWithStatusTest -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:47 IST" name="aftermethod" finished-at="2025-11-20T11:42:48 IST" duration-ms="1575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:48 IST" name="afterclass" finished-at="2025-11-20T11:42:49 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:49 IST" name="aftertest" finished-at="2025-11-20T11:42:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[used for parallel test]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+        <test-method is-config="true" signature="aftersuite()[pri:0, instance:campaign.CreateCampaignTest@7f36662c]" started-at="2025-11-20T11:42:49 IST" name="aftersuite" finished-at="2025-11-20T11:42:49 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closing of database connectivity]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- aftersuite -->
+      </class> <!-- campaign.CreateCampaignTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
